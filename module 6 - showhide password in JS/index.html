@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>show/hide pwd</title>
+</head>
+<body>
+    <input type="password" id="pass"> <button id="btn" onclick="showHidePassword()">show</button>
+</body>
+<script>
+    let btnElement=document.getElementById("btn")
+    let passElement=document.getElementById("pass")
+    function showHidePassword(){
+       if(btnElement.innerHTML=="show"){
+        passElement.type="text"
+        btnElement.innerHTML="hide"
+       }
+       else{
+        
+        passElement.type="password"
+        btnElement.innerHTML="show"
+       }
+    }
+</script>
+</html>
